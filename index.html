@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oral Journal — Privacy Policy</title>
+<meta name="description" content="Privacy policy for the Oral Journal app: what data it collects, where it is stored, and the controls you have.">
+<style>
+  :root {
+    --bg: #F4F7FB;
+    --surface: #FFFFFF;
+    --text: #1B2A38;
+    --muted: #57697B;
+    --accent: #235A97;
+    --accent-ink: #1C4C82;
+    --accent-soft: #E9F1FA;
+    --border: #E0E8F1;
+    --shadow: 0 1px 2px rgba(20, 40, 60, .04), 0 8px 28px rgba(20, 40, 60, .05);
+    --serif: "Charter", "Bitstream Charter", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0C131B;
+      --surface: #131F2A;
+      --text: #DBE6F0;
+      --muted: #92A4B5;
+      --accent: #74ABE2;
+      --accent-ink: #9CC4EE;
+      --accent-soft: #16283A;
+      --border: #24333F;
+      --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 10px 30px rgba(0, 0, 0, .35);
+    }
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    font-size: 17px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: clamp(2.5rem, 6vw, 5rem) clamp(1.25rem, 5vw, 2rem) 4rem;
+  }
+
+  .eyebrow {
+    font-size: .78rem;
+    font-weight: 600;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 0 0 .75rem;
+  }
+
+  h1 {
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: clamp(2.1rem, 6vw, 2.9rem);
+    line-height: 1.1;
+    letter-spacing: -.01em;
+    text-wrap: balance;
+    margin: 0 0 1rem;
+  }
+
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .35rem 1.25rem;
+    font-size: .92rem;
+    color: var(--muted);
+    padding-bottom: 1.75rem;
+    margin-bottom: 2.5rem;
+    border-bottom: 1px solid var(--border);
+  }
+  .meta b { color: var(--text); font-weight: 600; }
+
+  .lede {
+    font-size: 1.12rem;
+    line-height: 1.6;
+    color: var(--text);
+    margin: 0 0 2rem;
+  }
+
+  h2 {
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: 1.4rem;
+    letter-spacing: -.005em;
+    text-wrap: balance;
+    margin: 2.75rem 0 .85rem;
+    padding-top: .4rem;
+  }
+
+  p { margin: 0 0 1.05rem; }
+  a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
+  strong { font-weight: 600; }
+
+  ul { margin: 0 0 1.05rem; padding-left: 1.2rem; }
+  li { margin: 0 0 .5rem; }
+  li::marker { color: var(--accent); }
+
+  .summary {
+    background: var(--accent-soft);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 1.4rem 1.5rem .4rem;
+    margin: 0 0 2.5rem;
+    box-shadow: var(--shadow);
+  }
+  .summary .eyebrow { margin-bottom: .6rem; }
+  .summary ul { list-style: none; padding-left: 0; }
+  .summary li {
+    position: relative;
+    padding-left: 1.6rem;
+    line-height: 1.5;
+  }
+  .summary li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: .55em;
+    width: .5rem;
+    height: .5rem;
+    border-radius: 50%;
+    background: var(--accent);
+  }
+
+  .table-scroll { overflow-x: auto; margin: 0 0 1.25rem; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: .95rem;
+    min-width: 460px;
+  }
+  th, td {
+    text-align: left;
+    vertical-align: top;
+    padding: .7rem .85rem;
+    border-bottom: 1px solid var(--border);
+  }
+  thead th {
+    font-family: var(--sans);
+    font-size: .74rem;
+    font-weight: 700;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  tbody td:first-child { font-weight: 600; color: var(--text); white-space: nowrap; }
+  tbody td { color: var(--muted); }
+  tbody tr:last-child td { border-bottom: none; }
+
+  .footer {
+    margin-top: 3.5rem;
+    padding-top: 1.75rem;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: .92rem;
+  }
+  .footer a { font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="eyebrow">Oral Journal</p>
+  <h1>Privacy Policy</h1>
+  <div class="meta">
+    <span>Effective <b>July 9, 2026</b></span>
+    <span>Last updated <b>July 9, 2026</b></span>
+  </div>
+
+  <p class="lede">Oral Journal lets you keep a personal journal by speaking instead of typing. Your recordings are transcribed and saved so you can read them back later. This policy explains, in plain terms, exactly what the app collects, where it goes, and the control you have over it.</p>
+
+  <div class="summary">
+    <p class="eyebrow">At a glance</p>
+    <ul>
+      <li>The app stores your voice recordings, their transcripts, and — if you allow it — the location where each entry was recorded.</li>
+      <li>Your data is kept in the app's own private cloud storage (Amazon Web Services) and is <strong>never sold or used for advertising</strong>.</li>
+      <li>Recordings and transcripts are processed by OpenAI solely to transcribe your speech and generate the summaries you request.</li>
+      <li>There are no accounts with passwords, no analytics, and no cross-app tracking.</li>
+      <li>You can play, delete, and export any entry from inside the app at any time.</li>
+    </ul>
+  </div>
+
+  <h2>Who this policy is from</h2>
+  <p>Oral Journal is an independently developed app. In this policy, “we,” “us,” and “the app” refer to the developer of Oral Journal. If you have any questions, you can reach us at the email address at the bottom of this page.</p>
+
+  <h2>What we collect</h2>
+  <p>We only collect what the app needs to work. We do not ask for your name, and there is no password-based account.</p>
+  <div class="table-scroll">
+    <table>
+      <thead>
+        <tr><th>Data</th><th>Why we collect it</th><th>Where it's stored</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Voice recordings</td><td>They are your journal entries; we transcribe and save them so you can listen again.</td><td>Amazon Web Services (private storage)</td></tr>
+        <tr><td>Transcripts</td><td>The written version of each recording, shown to you in the app.</td><td>Amazon Web Services (private database)</td></tr>
+        <tr><td>Location <span style="font-weight:400">(optional)</span></td><td>To label where an entry was recorded, only if you grant location permission.</td><td>Stored with the entry on AWS</td></tr>
+        <tr><td>Account ID</td><td>A label you choose so your entries stay grouped together on your device.</td><td>Stored with your entries on AWS</td></tr>
+        <tr><td>Date &amp; time</td><td>To organize entries by day.</td><td>Stored with the entry on AWS</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>The microphone is used only while you are actively recording an entry. Location is read only at the moment you record, and only if you have granted permission — you can decline and still use the app.</p>
+
+  <h2>Your account ID</h2>
+  <p>Oral Journal does not use traditional sign-in. Instead you pick a simple <strong>account ID</strong> — any label you like — which keeps your entries grouped together. It is not verified and is not tied to your real identity. Anyone who enters the same account ID on the same app can reach the entries saved under it, so choose an ID that isn't easy to guess if privacy matters to you.</p>
+
+  <h2>How your data is processed</h2>
+  <p>To turn your speech into text and to create the optional daily summaries, your recordings and transcripts are sent to <strong>OpenAI</strong>, which provides the transcription and summarization technology. OpenAI processes this content only to return the result to the app. Per OpenAI's API terms, content sent through the API is not used to train its models.</p>
+  <p>All of your entries are stored in the app's own private cloud infrastructure on <strong>Amazon Web Services (AWS)</strong>, located in the United States.</p>
+
+  <h2>What we do not do</h2>
+  <ul>
+    <li>We do not sell or rent your data to anyone.</li>
+    <li>We do not use your data for advertising, and we show no ads.</li>
+    <li>We do not run analytics or tracking, and we do not track you across other apps or websites.</li>
+    <li>We do not share your entries with anyone except the service providers named above, and only as needed to run the app.</li>
+  </ul>
+
+  <h2>Your choices and controls</h2>
+  <ul>
+    <li><strong>Delete:</strong> You can delete any entry from within the app. Deleting an entry removes its recording and transcript from our storage.</li>
+    <li><strong>Export:</strong> You can export all of your entries to a file (a readable copy or a full backup) and keep it wherever you like — the file is yours.</li>
+    <li><strong>Location:</strong> You can grant or deny location access at any time in your device's Settings; the app works either way.</li>
+    <li><strong>Full deletion request:</strong> To have all data under your account ID removed, email us and we will delete it.</li>
+  </ul>
+
+  <h2>Data retention</h2>
+  <p>Your entries stay stored so they remain available to you across your devices, until you delete them or ask us to remove all data associated with your account ID.</p>
+
+  <h2>Security</h2>
+  <p>Your data is transmitted over encrypted connections (HTTPS) and stored in access-controlled cloud storage. No method of transmission or storage is ever completely secure, but we take reasonable measures to protect your information.</p>
+
+  <h2>Children's privacy</h2>
+  <p>Oral Journal is not directed to children under 13, and we do not knowingly collect data from them. If you believe a child has used the app, contact us and we will remove the associated data.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, we will update the date at the top of this page. Continued use of the app after an update means you accept the revised policy.</p>
+
+  <div class="footer">
+    <p>Questions, requests, or data-deletion inquiries? Contact us at <a href="mailto:lisuqing511@gmail.com">lisuqing511@gmail.com</a>.</p>
+  </div>
+</div>
+</body>
+</html>
