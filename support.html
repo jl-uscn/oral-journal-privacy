@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oral Journal — Support</title>
+<meta name="description" content="Support and help for the Oral Journal app: contact, common questions, exporting and deleting your data.">
+<style>
+  :root {
+    --bg: #F4F7FB;
+    --surface: #FFFFFF;
+    --text: #1B2A38;
+    --muted: #57697B;
+    --accent: #235A97;
+    --accent-soft: #E9F1FA;
+    --border: #E0E8F1;
+    --shadow: 0 1px 2px rgba(20, 40, 60, .04), 0 8px 28px rgba(20, 40, 60, .05);
+    --serif: "Charter", "Bitstream Charter", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0C131B; --surface: #131F2A; --text: #DBE6F0; --muted: #92A4B5;
+      --accent: #74ABE2; --accent-soft: #16283A; --border: #24333F;
+      --shadow: 0 1px 2px rgba(0,0,0,.3), 0 10px 30px rgba(0,0,0,.35);
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text); font-family: var(--sans);
+    font-size: 17px; line-height: 1.65; -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: clamp(2.5rem,6vw,5rem) clamp(1.25rem,5vw,2rem) 4rem; }
+  .eyebrow { font-size: .78rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin: 0 0 .75rem; }
+  h1 { font-family: var(--serif); font-weight: 600; font-size: clamp(2.1rem,6vw,2.9rem); line-height: 1.1; letter-spacing: -.01em; text-wrap: balance; margin: 0 0 1rem; }
+  .meta { font-size: .92rem; color: var(--muted); padding-bottom: 1.75rem; margin-bottom: 2.5rem; border-bottom: 1px solid var(--border); }
+  .lede { font-size: 1.12rem; line-height: 1.6; margin: 0 0 2rem; }
+  h2 { font-family: var(--serif); font-weight: 600; font-size: 1.4rem; text-wrap: balance; margin: 2.5rem 0 .6rem; }
+  p { margin: 0 0 1.05rem; }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
+  strong { font-weight: 600; }
+  .contact {
+    background: var(--accent-soft); border: 1px solid var(--border); border-radius: 14px;
+    padding: 1.4rem 1.5rem; margin: 0 0 2.5rem; box-shadow: var(--shadow);
+  }
+  .contact p { margin: 0; }
+  .contact a { font-weight: 600; font-size: 1.08rem; }
+  .footer { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); color: var(--muted); font-size: .92rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="eyebrow">Oral Journal</p>
+  <h1>Support</h1>
+  <div class="meta">Help with recording, transcripts, and your data.</div>
+
+  <p class="lede">Oral Journal is a voice-first journal: tap record, speak, and your words are transcribed and saved so you can read them back later.</p>
+
+  <div class="contact">
+    <p>Need help or have a question? Email <a href="mailto:lisuqing511@gmail.com">lisuqing511@gmail.com</a> and we'll get back to you.</p>
+  </div>
+
+  <h2>Common questions</h2>
+
+  <p><strong>My recording didn't transcribe.</strong> Make sure you granted microphone permission and spoke clearly for a second or two. Very short or silent recordings can't be transcribed — just record again.</p>
+
+  <p><strong>How do I back up or export my entries?</strong> Open the account panel in the app and choose <strong>Export all entries</strong>. You can save a readable copy or a full backup file to Files, iCloud Drive, or email — the file is yours to keep.</p>
+
+  <p><strong>How do I delete an entry?</strong> Each entry can be deleted directly in the app, which removes its recording and transcript from storage.</p>
+
+  <p><strong>How do I delete all my data?</strong> Email us at the address above and we'll remove everything stored under your account ID.</p>
+
+  <p><strong>What is an account ID?</strong> It's a simple label you choose to keep your entries grouped together — there's no password. Pick something not easy to guess if privacy matters to you.</p>
+
+  <div class="footer">
+    <p>See also our <a href="./">Privacy Policy</a>.</p>
+  </div>
+</div>
+</body>
+</html>
