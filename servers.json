@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "default_region": "us",
+  "regions": [
+    {
+      "key": "us",
+      "label": "United States",
+      "sublabel": "Fastest in North America",
+      "url": "https://ru0oinn2al.execute-api.us-east-2.amazonaws.com/dev"
+    }
+  ]
+}
